@@ -1,0 +1,94 @@
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: rgb(228, 231, 221);
+    font-size: 28px;
+}
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: beige;
+    font-size: 25px;
+}
+
+body{
+    background-color: rgba(61, 14, 0, 0.932);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: beige;
+}
+#poesia{
+    background-color: transparent;
+    font-size: 10px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.estiloespecial{
+    color: rgb(255, 255, 255);
+    font-size: 28px;
+}
+header{
+    background-color: #855013;
+    margin: 0;
+    padding: 10px;
+    border: none;
+    border-radius: 0;
+    width: 100%;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    color: white;
+    margin-top: 200px;
+}
+#fotoperritos{
+    margin: auto;
+    border: 3px solid;
+    width: 300px;
+    height: auto;
+    display: block;
+}
+.texto{
+    background-color: transparent;
+    width: 80%;
+    padding: 5px;
+    margin: 20px auto;
+    color: rgb(255, 255, 255);
+    font-size: 8px;
+    line-height: 1.5%;
+    text-align: center;
+
+    white-space: normal;
+}
+.boton{
+    width: 134px;
+    height: 37px;
+    border-radius: 30px;
+    background: #632902;
+    margin: 20px;
+    list-style: none;
+    text-align: center;
+    line-height: 37px;
+}
+.boton a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    justify-content: space-around;
+    padding: 0%;
+}
+#fotoprincipal{
+    width: 40%;
+    height: auto;
+    text-align: center;
+    margin: 20px auto;
+    display: block;
+}
+.contenedor{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+footer p{
+    font-size: 14px;
+}
